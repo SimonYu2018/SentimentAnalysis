@@ -1,0 +1,7 @@
+2025-05-28 16:46:37,324 - INFO - Epoch 1, Train Loss: 0.4546, Val Loss: 0.3507, Acc: 0.8553, Precision: 0.8573, Recall: 0.8583,F-score: 0.8575
+2025-05-28 16:46:54,471 - INFO - Epoch 2, Train Loss: 0.3240, Val Loss: 0.3468, Acc: 0.8589, Precision: 0.8623, Recall: 0.8598,F-score: 0.8605
+2025-05-28 16:47:11,513 - INFO - Epoch 3, Train Loss: 0.2776, Val Loss: 0.3477, Acc: 0.8574, Precision: 0.8597, Recall: 0.8604,F-score: 0.8592
+2025-05-28 16:47:28,656 - INFO - Epoch 4, Train Loss: 0.2407, Val Loss: 0.3684, Acc: 0.8561, Precision: 0.8527, Recall: 0.8615,F-score: 0.8564
+2025-05-28 16:47:45,777 - INFO - Epoch 5, Train Loss: 0.2090, Val Loss: 0.3947, Acc: 0.8597, Precision: 0.8602, Recall: 0.8601,F-score: 0.8602
+2025-05-28 16:48:02,868 - INFO - Epoch 6, Train Loss: 0.1516, Val Loss: 0.4742, Acc: 0.8591, Precision: 0.8631, Recall: 0.8569,F-score: 0.8596
+2025-05-28 16:48:20,017 - INFO - Epoch 7, Train Loss: 0.1162, Val Loss: 0.5193, Acc: 0.8593, Precision: 0.8622, Recall: 0.8581,F-score: 0.8600

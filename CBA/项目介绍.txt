@@ -1,0 +1,15 @@
+程序整体运行环境：
+    操作系统	Windows11
+    GPU	NVIDIA GeForce RTX 3050
+    基于word2vec下的环境 Python 3.10 torch	2.6.0+cu118
+    基于glove下的环境 Python 3.8 torch	2.0.0+cu118
+    性能最优模型已经封装在pyqt文件夹下
+文件介绍：
+    1.Crawler文件夹为爬虫所需要的代码
+    2.DataClean文件夹为数据清洗文件夹
+    3.DataSet1和DateSet2分别为两个数据集
+    4.ModelTrainCBOW是以word2vec训练方式生成的词向量为基础的训练模型包括WBiLSTM、WBiGRU、WMamba、WTransformer等模型，Mamba模型需要在云服务器上运行，此配置在python3.10下运行，根据config配置文件切换不同的训练模型，训练之后的模型的同名文件夹。
+    5.ModelTrainGlove是以glove训练方式生成的词向量为基础的训练模型包括GBiLSTM、GBiGRU、GMamba、GTransformer等模型，同上Mamba模型需要在云服务器上运行，另外因为glove兼容库的原因需要在python3.8环境下运行，根据config配置文件切换不同的训练模型，训练之后的模型的同名文件夹。
+    6.Word2Embedding为根据语料库训练词向量
+    7.pyqt为基于PyQt5的情感分析系统，sentiment_gui1.0.py为系统启动代码，dist文件为生成的系统exe
+    8.ModelTrainCBOW和ModelTrainGlove文件夹下生成的性能不佳的模型因为空间受限均已删除，只保留了CBA模型，其他模型可以调节config文件来重新训练。

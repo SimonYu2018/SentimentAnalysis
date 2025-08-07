@@ -1,0 +1,21 @@
+Glove/DataSet1:
+
+    BiLSTMModel:Acc: 0.7700, Precision: 0.6406, Recall: 0.6514,F-score: 0.6431
+    BiLSTMAttentionModel:Acc: 0.7220, Precision: 0.6538, Recall: 0.6496,F-score: 0.6383
+    CNNBiLSTMAttentionModel:Acc: 0.7540, Precision: 0.6587, Recall: 0.6665,F-score: 0.6602
+    TransformerModel:Acc: 0.7282, Precision: 0.6248, Recall: 0.6480,F-score: 0.6328
+
+Glove/DataSet1/数据增强:
+    GBiGRUModel:Acc: 0.8596, Precision: 0.8640, Recall: 0.8585,F-score: 0.8585
+    GBiLSTMModel:Acc: 0.8714, Precision: 0.8742, Recall: 0.8735,F-score: 0.8708
+    GBAModel:Acc: 0.8914, Precision: 0.8911, Recall: 0.8919,F-score: 0.8904
+    GCBAModel:Acc: 0.9035, Precision: 0.9043, Recall: 0.9037,F-score: 0.9038
+    GTransformerModel:Acc: 0.8797, Precision: 0.8807, Recall: 0.8811,F-score: 0.8791
+
+Glove/DataSet2:
+    GBiGRUModel:Acc: 0.8448, Precision: 0.8399, Recall: 0.8459,F-score: 0.8421
+    GBiLSTMModel:Acc: 0.8444, Precision: 0.8466, Recall: 0.8377,F-score: 0.8413
+    GBAModel:Acc: 0.8544, Precision: 0.8585, Recall: 0.8484,F-score: 0.8527
+    GCBAModel:Acc: 0.8584, Precision: 0.8632, Recall: 0.8551,F-score: 0.8586
+    GTransformerModel:Acc: 0.8172, Precision: 0.8129, Recall: 0.8220,F-score: 0.8154
+

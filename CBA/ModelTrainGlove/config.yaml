@@ -1,0 +1,59 @@
+# config.yaml
+
+# ========== 数据配置 ==========
+data:
+  #数据集1
+#  train_path: "../DataSet1/train_data.csv"
+#  valid_path: "../DataSet1/val_data.csv"
+#  test_path: "../DataSet1/test_data.csv"
+#  encoding: "utf-8"
+  #数据集2
+  train_path: "../DataSet2/train_data.csv"
+  valid_path: "../DataSet2/val_data.csv"
+  test_path: "../DataSet2/test_data.csv"
+  encoding: "utf-8"
+
+# ========== 词向量配置 ==========
+embedding:
+   #word2vec_cbow
+#  path: "../WordEmbedding/word2Vector/word2vec_cbow_200.bert-base-chinese"
+#  vector_dim: 200  # 可自动读取，无需手动设置
+
+#  #word2vec_skip
+#   path: "../WordEmbedding/word2Vector/word2vec_skip.bert-base-chinese"
+#   vector_dim: 100  # 可自动读取，无需手动设置
+
+   #glove运行在py3.6的环境中
+   path: "../WordEmbedding/GloveVector/my_glove_vectors.txt"
+   vector_dim: 100  # 可自动读取，无需手动设置
+
+
+# ========== 模型配置 ==========
+model: "GBiLSTM"
+# 备选项     "GBiGRU" "GBiLSTM"   "GBA"   "GCBA"   "GTransformer"    "GMamba"
+
+
+# ========== 训练参数 ==========
+train_arg:
+  batch_size: 64
+  epochs: 50
+  learning_rate: 0.001
+  weight_decay: 0.0001              #优化器的梯度延迟优化
+  patience: 5                       #早停机制的耐心值
+  label_smoothing: 0.05
+  lr_scheduler_patience: 2           # 学习率多久不提升开始降低
+  lr_min: 0.000001                    # 学习率下限
+
+# ========== 输出和可视化 ==========
+output:
+  path: "./GBiLSTM"
+  save_model_name: "bilstm_model.pt"
+  save_plots:
+    - "1.png"       # Train & Val Loss
+    - "2.png"       # Precision & Recall
+    - "3.png"       # F1-score
+    - "confusion_matrix.png"
+
+#========== 测试输出地址 ==========
+test_out: './Result'
+
